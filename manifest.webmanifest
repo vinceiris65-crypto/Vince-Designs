@@ -1,0 +1,17 @@
+{
+  "name": "Vince Designs",
+  "short_name": "Vince Designs",
+  "description": "Animated design portfolio for Vince Designs.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09111a",
+  "theme_color": "#0e141d",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
